@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="ident_dark.svg">
-  <img alt="Daniel Than: Software Engineer / AI Engineer. Multi-agent AI, LLM apps, full-stack and mobile. B.S. AI-Enabled Software Engineering, NKU, May 2027." src="ident_light.svg" width="100%">
+  <img alt="Daniel Than: Software Engineer / AI Engineer. Multi-agent AI, LLM apps, full-stack and mobile. B.S. AI-Enabled Software Engineering, NKU, December 2027." src="ident_light.svg" width="100%">
 </picture>
 
 <picture>
@@ -21,7 +21,7 @@
 |---|---|---|
 | **Night City Office** | A Claude lead plans and reviews work for 5 local LLMs across two machines, then applies it to Roblox Studio, Blender and Figma through MCP | [Code](https://github.com/DANTHAND005/night-city-office) |
 | **Norse Whiteboard** | AI study whiteboard with live drawing and a Gemini tutor. 4th place, NKU Hackathon | [Live demo](https://danthand005.github.io/Hackathon-Norse-Whiteboard/) · [Code](https://github.com/DANTHAND005/Hackathon-Norse-Whiteboard) |
-| **Step Quest** | iPhone steps → coins → friend leaderboards. FastAPI + Flutter, 35 tests | [Code](https://github.com/DANTHAND005/step-quest) |
+| **Step Quest** | iPhone steps → coins → friend leaderboards. FastAPI + Flutter, 70 server tests | [Code](https://github.com/DANTHAND005/step-quest) |
 | **ClassKeeper** | Full-stack student planner with Canvas LMS import | [Code](https://github.com/DANTHAND005/classkeeper) |
 
 <details>

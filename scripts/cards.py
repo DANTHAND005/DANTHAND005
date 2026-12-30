@@ -17,7 +17,7 @@ PROFILE = {
     "title": "SOFTWARE ENGINEER / AI ENGINEER",
     "focus": "Multi-Agent AI · LLM Apps · Full-Stack · Mobile",
     "rows": [
-        ("EDUCATION", ["B.S. AI-Enabled Software Engineering", "Northern Kentucky University · May 2027"]),
+        ("EDUCATION", ["B.S. AI-Enabled Software Engineering", "Northern Kentucky University · December 2027"]),
         ("STACK", ["Python · JavaScript · Java · SQL · Dart", "React · FastAPI · Node · Flutter · Supabase"]),
         ("AI", ["Claude Code · MCP · Ollama · LiteLLM", "Gemini API · PyTorch · Reinforcement Learning"]),
         ("WINS", ["4th Place · NKU Hackathon", "DQN research presented to 500+ people"]),
@@ -27,7 +27,7 @@ PROJECTS = [  # (name, tagline, stack, status, url or "")
     ("Night City Office", "Claude lead + 5 local LLMs, applies work via MCP", "Python · FastAPI · Ollama", "ACTIVE", ""),
     ("Norse Whiteboard", "AI study whiteboard · 4th place hackathon", "React · Supabase · Gemini", "LIVE",
      "https://github.com/DANTHAND005/Hackathon-Norse-Whiteboard"),
-    ("Step Quest", "Steps → coins → friend leaderboards", "FastAPI · Flutter · 35 tests", "SHIPPED",
+    ("Step Quest", "Steps → coins → friend leaderboards", "FastAPI · Flutter · 70 tests", "SHIPPED",
      "https://github.com/DANTHAND005/step-quest"),
     ("ClassKeeper", "Student planner with Canvas import", "React · Express · MongoDB", "SHIPPED",
      "https://github.com/DANTHAND005/classkeeper"),
