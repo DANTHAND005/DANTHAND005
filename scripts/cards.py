@@ -17,7 +17,7 @@ PROFILE = {
     "title": "TECH LEAD / AI ENGINEER",
     "focus": "AI Agents · RAG · Voice AI · Full-Stack",
     "rows": [
-        ("NOW", ["Leading engineering on HANA at Foregone SI", "AI platform for real estate deals · 2,000+ tests"]),
+        ("NOW", ["Co-leading engineering on HANA at Foregone SI", "AI platform for real estate deals · 2,000+ tests"]),
         ("EDUCATION", ["B.S. AI-Enabled Software Engineering", "Northern Kentucky University · December 2027"]),
         ("STACK", ["Python · TypeScript · JavaScript · SQL · Dart", "FastAPI · Next.js · React · Supabase · Flutter"]),
         ("AI", ["Claude Code · RAG · MCP · LLM evaluation", "Ollama · LiteLLM · Gemini API · PyTorch"]),

@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="ident_dark.svg">
-  <img alt="Daniel Than: Tech Lead / AI Engineer. AI agents, RAG, voice AI and full-stack. Leading engineering on HANA at Foregone SI. B.S. AI-Enabled Software Engineering, NKU, December 2027." src="ident_light.svg" width="100%">
+  <img alt="Daniel Than: Tech Lead / AI Engineer. AI agents, RAG, voice AI and full-stack. Co-leading engineering on HANA at Foregone SI. B.S. AI-Enabled Software Engineering, NKU, December 2027." src="ident_light.svg" width="100%">
 </picture>
 
 <picture>
@@ -17,7 +17,7 @@
   <img alt="Featured projects: Night City Office, Norse Whiteboard, Step Quest, ClassKeeper" src="projects_light.svg" width="100%">
 </picture>
 
-I lead engineering on **HANA** at Foregone SI, an AI platform that reads real estate deal files, pulls out the figures with their sources, then screens and underwrites the deal. I build by directing coding agents such as Claude Code, then I review and test what they write. HANA's code is private; the projects below are open.
+I co-lead engineering on **HANA** at Foregone SI, an AI platform that reads real estate deal files, pulls out the figures with their sources, then screens and underwrites the deal. I build by directing coding agents such as Claude Code, then I review and test what they write. HANA's code is private; the projects below are open.
 
 | PROJECT | WHAT IT IS | LINKS |
 |---|---|---|
