@@ -14,17 +14,19 @@ from html import escape
 USER = "DANTHAND005"
 PROFILE = {
     "handle": "daniel@danthand005",
-    "title": "SOFTWARE ENGINEER / AI ENGINEER",
-    "focus": "Multi-Agent AI · LLM Apps · Full-Stack · Mobile",
+    "title": "TECH LEAD / AI ENGINEER",
+    "focus": "AI Agents · RAG · Voice AI · Full-Stack",
     "rows": [
+        ("NOW", ["Leading engineering on HANA at Foregone SI", "AI platform for real estate deals · 2,000+ tests"]),
         ("EDUCATION", ["B.S. AI-Enabled Software Engineering", "Northern Kentucky University · December 2027"]),
-        ("STACK", ["Python · JavaScript · Java · SQL · Dart", "React · FastAPI · Node · Flutter · Supabase"]),
-        ("AI", ["Claude Code · MCP · Ollama · LiteLLM", "Gemini API · PyTorch · Reinforcement Learning"]),
-        ("WINS", ["4th Place · NKU Hackathon", "DQN research presented to 500+ people"]),
+        ("STACK", ["Python · TypeScript · JavaScript · SQL · Dart", "FastAPI · Next.js · React · Supabase · Flutter"]),
+        ("AI", ["Claude Code · RAG · MCP · LLM evaluation", "Ollama · LiteLLM · Gemini API · PyTorch"]),
+        ("WINS", ["4th Place · NKU Hackathon", "Research shown at a 500+ person event"]),
     ],
 }
 PROJECTS = [  # (name, tagline, stack, status, url or "")
-    ("Night City Office", "Claude lead + 5 local LLMs, applies work via MCP", "Python · FastAPI · Ollama", "ACTIVE", ""),
+    ("Night City Office", "Claude lead + 5 local LLMs, 900+ tasks done", "Python · FastAPI · Ollama", "ACTIVE",
+     "https://github.com/DANTHAND005/night-city-office"),
     ("Norse Whiteboard", "AI study whiteboard · 4th place hackathon", "React · Supabase · Gemini", "LIVE",
      "https://github.com/DANTHAND005/Hackathon-Norse-Whiteboard"),
     ("Step Quest", "Steps → coins → friend leaderboards", "FastAPI · Flutter · 70 tests", "SHIPPED",
@@ -183,7 +185,7 @@ def projects(t):
 
 
 # Only these public repos are listed, in this order; private ones appear once made public.
-FEATURED = ["Hackathon-Norse-Whiteboard", "step-quest", "AI-Snake-Game", "christmas-addon", "classkeeper"]
+FEATURED = ["night-city-office", "Hackathon-Norse-Whiteboard", "step-quest", "AI-Snake-Game", "christmas-addon", "classkeeper"]
 
 
 def readme_table(repos):

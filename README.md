@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="ident_dark.svg">
-  <img alt="Daniel Than: Software Engineer / AI Engineer. Multi-agent AI, LLM apps, full-stack and mobile. B.S. AI-Enabled Software Engineering, NKU, December 2027." src="ident_light.svg" width="100%">
+  <img alt="Daniel Than: Tech Lead / AI Engineer. AI agents, RAG, voice AI and full-stack. Leading engineering on HANA at Foregone SI. B.S. AI-Enabled Software Engineering, NKU, December 2027." src="ident_light.svg" width="100%">
 </picture>
 
 <picture>
@@ -17,12 +17,15 @@
   <img alt="Featured projects: Night City Office, Norse Whiteboard, Step Quest, ClassKeeper" src="projects_light.svg" width="100%">
 </picture>
 
+I lead engineering on **HANA** at Foregone SI, an AI platform that reads real estate deal files, pulls out the figures with their sources, then screens and underwrites the deal. I build by directing coding agents such as Claude Code, then I review and test what they write. HANA's code is private; the projects below are open.
+
 | PROJECT | WHAT IT IS | LINKS |
 |---|---|---|
-| **Night City Office** | A Claude lead plans and reviews work for 5 local LLMs across two machines, then applies it to Roblox Studio, Blender and Figma through MCP | [Code](https://github.com/DANTHAND005/night-city-office) |
-| **Norse Whiteboard** | AI study whiteboard with live drawing and a Gemini tutor. 4th place, NKU Hackathon | [Live demo](https://danthand005.github.io/Hackathon-Norse-Whiteboard/) · [Code](https://github.com/DANTHAND005/Hackathon-Norse-Whiteboard) |
-| **Step Quest** | iPhone steps → coins → friend leaderboards. FastAPI + Flutter, 70 server tests | [Code](https://github.com/DANTHAND005/step-quest) |
+| **Night City Office** | A Claude lead plans and reviews work for 5 local LLMs on two computers. 900+ tasks finished. Only approved work reaches Roblox Studio, Blender and Figma, through MCP | [Code](https://github.com/DANTHAND005/night-city-office) |
+| **Norse Whiteboard** | AI study whiteboard with live drawing and a Gemini tutor. 4th place, NKU Hackathon, as the only developer on a team of three | [Live demo](https://danthand005.github.io/Hackathon-Norse-Whiteboard/) · [Code](https://github.com/DANTHAND005/Hackathon-Norse-Whiteboard) |
+| **Step Quest** | iPhone steps → coins → friend leaderboards. FastAPI + Flutter, 70 server tests | [Live demo](https://danthand005.github.io/step-quest/app/) · [Code](https://github.com/DANTHAND005/step-quest) |
 | **ClassKeeper** | Full-stack student planner with Canvas LMS import | [Code](https://github.com/DANTHAND005/classkeeper) |
+| **AI Snake** | Deep Q-Learning agent in PyTorch. Best score rose from 2 to 53 with training. NKU undergraduate research | [Code](https://github.com/DANTHAND005/AI-Snake-Game) |
 
 <details>
 <summary><b>ALL PUBLIC REPOS</b></summary>
